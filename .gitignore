@@ -1,0 +1,29 @@
+# macOS artifacts
+__MACOSX/
+.DS_Store
+**/.DS_Store
+
+# Dataset images (proprietary, not for distribution)
+ucc/dataset/images/
+ucc/dataset/labels/*.cache
+
+# Model weights (binary, too large for git)
+*.pt
+ucc/runs/detect/train/weights/
+
+# Generated test output images (large, reproducible)
+ucc/test_result/comparison/
+ucc/test_result/predictions/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/

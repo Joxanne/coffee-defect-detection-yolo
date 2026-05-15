@@ -1,0 +1,14 @@
+# Deep Learning & Computer Vision
+ultralytics>=8.0.0
+
+# Data Processing & Analysis
+numpy>=1.24.0,<2.3.0
+opencv-python>=4.8.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Data Handling
+pyyaml>=6.0
+Pillow>=10.0.0
